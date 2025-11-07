@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="top">
+        <div class="left">
+          <div class='meetUp'>
+          <a href="/index.html"><img src="/assets/Vector.svg" alt=""></a>
+          </div>
+          <div class="left-input">
+            <input
+              type="text"
+              placeholder="Search events"
+              class="search_text"
+            />
+            <input type="text" value="Mountain View, CA" class="mountainView" />
+            <img
+              src="./assets/Button - Search events.svg"
+              alt="лупа"
+              class="lupa"
+            />
+          </div>
+        </div>
+          <div class="right">
+          <button class="eng">
+            <img
+              src="./assets/SVG (1).svg"
+              alt="планетка"
+              class="planet_icon"
+            />
+            English</button>
+          <button class="logIn">Log in</button>
+          <button class="signUp">Sign up<button>
+            <button class='adaptive-signUp'>Sign up</button>
+          </div>
+
+          <input type="text" placeholder='Search events' class='input-adaptive-second-page'>
+          <img
+              src="./assets/Button - Search events.svg"
+              alt="лупа"
+              class="lupa-adaptive"
+            />
+    </header>
+    
+    <main>
+        <section class='filter'>
+            <div class='container'>
+                <div class="filter-events">
+                  <h2>Events near New York, NY</h2>
+                  <div class='filter-events-nav'>
+                  <p class='text-filters-events'>Events</p>
+
+                    <div class='filter-events-nav-menu'>
+                      <div class='select-container'>
+                      <select id="type">
+                        <option value="">Any type</option>
+                        <option id="online">Online</option>
+                        <option id="offline">Offline</option>
+                      </select>
+                      </div>
+
+                      <div class='select-container'>
+                      <select id="distance">
+                        <option value="">Any Distance</option>
+                        <option id="5">5 km</option>
+                        <option id="10">10 km</option>
+                        <option id="15">15 km</option>
+                        <option id="25">25 km</option>
+                        <option id="50">50 km</option>
+                        <option id="75">75 km</option>
+                        <option id="100">100 km</option>
+                      </select>
+                      </div>
+
+                      <div class='select-container'>
+                        <select id="categorie">
+                          <option value="">Any Categorie</option>
+                          <option value="social activities" id='social'>Social Activities</option>
+                          <option value="technology" id='technology'>Technology</option>
+                          <option value="business" id='business'>Business</option>
+                          <option value="hobbies and passions" id='hobbies'>Hobbies and Passions</option>
+                          <option value="health and wellbeing" id='health'>Health and Wellbeing</option>
+                        </select>
+                      </div>
+
+                  <div class="select-container">
+                  <select id="date">
+                  <option value="" id='day'>Any Dates</option>
+                  <option id="2024-03-13T11:00:00">
+                    Mar 13, 11:00 AM
+                  </option>
+                  <option id="2024-03-14T11:00:00">
+                    Mar 14, 11:00 AM
+                  </option>
+                  <option id="2024-03-14T20:00:00">Mar 14, 8:00 PM</option>
+                  <option id="2024-03-16T14:00:00">Mar 16, 2:00 PM</option>
+                  <option id="2024-03-23T11:30:00">
+                    Mar 23, 11:30 AM
+                  </option>
+                  <option id="2024-03-30T14:00:00">Mar 30, 2:00 PM</option>
+                  </select>
+                  </div>
+
+                  <button class='reset' onclick="location.href='/second.html';"><img src="/assets/Reset.svg" alt="" class='reset-img'></button>
+
+                  </div>
+
+                  </div>
+                </div>
+                <div class='event-container'></div>
+            </div>
+<div class='container-map'>
+  <p class='event-map-text'>Find events near</p>
+  <h3 class='event-map-title'>New York, NY</h3>
+    <div class='event-map'>
+  <div class='event-map-box'>
+    <button><img src="/assets/Button.svg" alt="" id='close-button'></button>
+    <div class='event-map-blur'></div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d774404.4767595942!2d-74.63902936799188!3d40.6956125086547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2z0J3RjNGOLdCZ0L7RgNC6LCDQodCo0JA!5e0!3m2!1sru!2sde!4v1734026012057!5m2!1sru!2sde" width="350" height="285" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</div>
+</div>
+  </section>
+</main>
+
+
+    <footer>
+        <div class='footer-container'>
+          <div class='get-started'>
+            <h3 class='title-get-started'>Create your own Meetup group.</h3>
+            <button class='button-get-started'>Get Started</button>
+          </div>
+  
+          <div class='footer-categories'>
+  
+            <div class='your-acc'>
+              <h3 class='title-your-acc'>Your Account</h3>
+              <p class='text-your-acc'>Sign up</p>
+              <p class='text-your-acc'>Log in</p>
+              <p class='text-your-acc'>Help</p>
+              <p class='text-your-acc'>Become an Affiliate</p>
+            </div>
+  
+            <div class='your-acc'>
+              <h3 class='title-your-acc'>Discover</h3>
+              <p class='text-your-acc'>Groups</p>
+              <p class='text-your-acc'>Calendar</p>
+              <p class='text-your-acc'>Topics</p>
+              <p class='text-your-acc'>Cities</p>
+              <p class='text-your-acc'>Online Events</p>
+              <p class='text-your-acc'>Local Guides</p>
+              <p class='text-your-acc'>Make Friends</p>
+            </div>
+  
+            <div class='your-acc'>
+              <h3 class='title-your-acc'>Meetup</h3>
+              <p class='text-your-acc'>About</p>
+              <p class='text-your-acc'>Blog</p>
+              <p class='text-your-acc'>Meetup Pro</p>
+              <p class='text-your-acc'>Careers</p>
+              <p class='text-your-acc'>Apps</p>
+              <p class='text-your-acc'>Podcast</p>
+            </div>
+          </div>
+  
+          <div class='follow-us-container'>
+  
+            <div class='follow-us-left'>
+              <h3 class='title-follow-us'>Follow us</h3>
+          <div class='img-follow-us-container'>
+                <img src="/assets/Link - Meetup on Facebook → SVG.svg" alt=""
+                class='img-follow-us'>
+                <img src="/assets/Link - Meetup on Twitter → SVG.svg" alt=""
+                class='img-follow-us'>
+                <img src="/assets/Link - Meetup on YouTube → SVG.svg" alt=""
+                class='img-follow-us'>
+                <img src="/assets/Link - Instagram → SVG.svg" alt=""
+                class='img-follow-us'>
+                <img src="/assets/Link - TikTok → SVG.svg" alt=""
+                class='img-follow-us'>
+              </div>
+            </div>
+            <div class='follow-us-right'>
+              <div class='cross-platforms'>
+                <!-- <img src="/assets/Google Play.svg" alt="">
+                <img src="/assets/App Store.svg" alt=""> -->
+              </div>
+            </div>
+          </div>
+          <div class='help'>
+            <h3 class='title-help'>© 2024 Meetup</h3>
+            <p class='text-help'>Terms of Service</p>
+            <p class='text-help'>Privacy Policy</p>
+            <p class='text-help'>Do Not Sell or Share My Personal Data</p>
+            <p class='text-help'>Cookie Policy</p>
+            <p class='text-help'>Help</p>
+          </div>
+        </div>
+      </footer>
+      
+    <script src="/script.js"></script>
+  </body>
+</html>
